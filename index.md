@@ -8,7 +8,7 @@ featured_image: /images/landing_page/sush.jpeg
 <section class="intro">
 	<div class="wrap">
 		<h1>About Me</h1>
-		<p>Hello! I'm Sushanth and I currently work on Computer Vision and ML at Intuitive Surgical.</p>
+		<p>Hello! I'm Raghav and I currently work at Intuitive Surgical.</p>
 	</div>
 </section>
 
