@@ -15,7 +15,7 @@ featured_image: /images/landing_page/sush.jpeg
 <section class="image-section">
 	<div class="wrap">
 		<figure>
-			<img src="{{ site.baseurl }}/images/landing_page/sush.jpeg" alt="Sushanth" class="full-width">
+			<img src="{{ site.baseurl }}/images/landing_page/Raghav.jpeg" alt="Raghav" class="full-width">
 			<figcaption class="image-caption">Pittsburgh!</figcaption>
 		</figure>
 	</div>
